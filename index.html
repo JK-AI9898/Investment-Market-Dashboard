@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Market Brief — 2026-12-17 22:12 SGT</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #e2e8f0;
+    --text: #0f172a;
+    --muted: #64748b;
+    --up: #15803d;
+    --down: #b91c1c;
+    --warn-bg: #fef3c7;
+    --warn-fg: #92400e;
+    --err-bg: #fee2e2;
+    --err-fg: #991b1b;
+    --info-bg: #eff6ff;
+    --info-fg: #1e40af;
+    --accent: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263244;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --up: #4ade80;
+      --down: #f87171;
+      --warn-bg: #451a03;
+      --warn-fg: #fcd34d;
+      --err-bg: #450a0a;
+      --err-fg: #fca5a5;
+      --info-bg: #172554;
+      --info-fg: #93c5fd;
+      --accent: #60a5fa;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b1120;
+    --surface: #111827;
+    --surface-2: #1e293b;
+    --border: #263244;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --up: #4ade80;
+    --down: #f87171;
+    --warn-bg: #451a03;
+    --warn-fg: #fcd34d;
+    --err-bg: #450a0a;
+    --err-fg: #fca5a5;
+    --info-bg: #172554;
+    --info-fg: #93c5fd;
+    --accent: #60a5fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  header h1 { margin: 0; font-size: 1.2rem; letter-spacing: -0.01em; }
+  .header-right { display: flex; align-items: center; gap: 12px; font-size: 0.85rem; color: var(--muted); }
+  .theme-btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+  }
+  main {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 18px 16px 40px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; }
+  }
+  .region-title {
+    margin: 0 0 12px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 6px;
+  }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 18px;
+  }
+  .panel-head { margin-bottom: 12px; }
+  .panel-title-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+  .panel-head h3 { margin: 0; font-size: 1.02rem; }
+  .panel-meta {
+    margin-top: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.77rem;
+    color: var(--muted);
+  }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+  }
+  .badge-warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .badge-stale { background: var(--warn-bg); color: var(--warn-fg); border: 1px solid currentColor; }
+  .badge-err { background: var(--err-bg); color: var(--err-fg); }
+  .mini-tag {
+    font-size: 0.66rem;
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .imp-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 4px;
+    margin-right: 6px;
+    background: var(--info-bg);
+    color: var(--info-fg);
+  }
+  .alert {
+    font-size: 0.8rem;
+    padding: 8px 11px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    word-break: break-word;
+  }
+  .alert-err { background: var(--err-bg); color: var(--err-fg); }
+  .alert-warn { background: var(--warn-bg); color: var(--warn-fg); }
+  .alert-info { background: var(--info-bg); color: var(--info-fg); }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 10px;
+  }
+  .metric-card {
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 11px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .metric-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+  .metric-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; }
+  .metric-val { font-size: 1.24rem; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .unit { font-size: 0.72rem; font-weight: 500; color: var(--muted); }
+  .metric-chg { font-size: 0.82rem; font-weight: 600; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .metric-extra { font-size: 0.72rem; color: var(--muted); margin-top: 4px; }
+  .metric-sub { font-size: 0.71rem; color: var(--muted); margin-top: 5px; }
+  .up { color: var(--up); }
+  .down { color: var(--down); }
+  .flat { color: var(--muted); }
+  .vix-wrap { margin-top: 6px; }
+  .vix-bar {
+    position: relative;
+    height: 6px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #16a34a 0%, #84cc16 25%, #eab308 50%, #f97316 75%, #dc2626 100%);
+  }
+  .vix-pin {
+    position: absolute;
+    top: -3px;
+    width: 4px;
+    height: 12px;
+    background: var(--text);
+    border-radius: 2px;
+    transform: translateX(-50%);
+  }
+  .vix-lbl { font-size: 0.73rem; margin-top: 4px; }
+  .news-list { list-style: none; padding: 0; margin: 0; }
+  .news-item {
+    display: flex;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .news-item:last-child { border-bottom: none; }
+  .news-rank { font-size: 0.78rem; font-weight: 700; color: var(--muted); min-width: 22px; padding-top: 2px; }
+  .news-body a { color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.9rem; }
+  .news-body a:hover { color: var(--accent); text-decoration: underline; }
+  .news-meta { font-size: 0.74rem; color: var(--muted); margin-top: 3px; }
+  footer {
+    text-align: center;
+    font-size: 0.76rem;
+    color: var(--muted);
+    padding: 12px 16px 28px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Morning Market Brief</h1>
+  <div class="header-right">
+    <span>Generated: <strong>2026-12-17 22:12 SGT</strong></span>
+    <button class="theme-btn" id="themeToggle" type="button">Toggle Light/Dark</button>
+  </div>
+</header>
+<main>
+  <div class="region-col">
+    <h2 class="region-title">United States — Macro &amp; News</h2>
+    <section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>US Macro &amp; Commodities</h3>
+        <div class="badges"><span class="badge badge-warn">DELAYED / EOD</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>yfinance (Yahoo)</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <div class="cards-grid">
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">S&amp;P 500</span>
+        <span class="mini-tag">yfinance (^GSPC)</span>
+      </div>
+      <div class="metric-val">6,974.08</div>
+      <div class="metric-chg up">+80.62 (+1.17%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-16</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">Nasdaq Composite</span>
+        <span class="mini-tag">yfinance (^IXIC)</span>
+      </div>
+      <div class="metric-val">23,448.50</div>
+      <div class="metric-chg up">+342.07 (+1.48%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-16</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">Dow Jones (DJI)</span>
+        <span class="mini-tag">yfinance (^DJI)</span>
+      </div>
+      <div class="metric-val">47,916.42</div>
+      <div class="metric-chg up">+202.91 (+0.43%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-16</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">Gold (XAU/USD)</span>
+        <span class="mini-tag">yfinance (GC=F)</span>
+      </div>
+      <div class="metric-val">3,692.00 <span class='unit'>USD/oz</span></div>
+      <div class="metric-chg up">+53.20 (+1.46%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">DXY Index</span>
+        <span class="mini-tag">yfinance (DX-Y.NYB)</span>
+      </div>
+      <div class="metric-val">106.32</div>
+      <div class="metric-chg down">-0.30 (-0.28%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">VIX Volatility</span>
+        <span class="mini-tag">yfinance (^VIX)</span>
+      </div>
+      <div class="metric-val">22.18</div>
+      <div class="metric-chg down">-1.59 (-6.69%)</div>
+      
+        <div class="vix-wrap">
+          <div class="vix-bar"><div class="vix-pin" style="left:74%;"></div></div>
+          <div class="vix-lbl down">Sentiment: <strong>Fear</strong></div>
+        </div>
+        
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">Cocoa Price</span>
+        <span class="mini-tag">yfinance (CC=F)</span>
+      </div>
+      <div class="metric-val">5,350 <span class='unit'>USD/MT</span></div>
+      <div class="metric-chg up">+155 (+2.98%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">FCPO (Palm Oil)</span>
+        <span class="mini-tag">yfinance (CPO=F)</span>
+      </div>
+      <div class="metric-val">1,045 <span class='unit'>USD/MT</span></div>
+      <div class="metric-chg up">+8 (+0.82%)</div>
+      <div class="metric-extra">≈ MYR 4,368/MT (USD/MYR 4.180)</div>
+      <div class="metric-sub">Close: 2026-12-16</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">WTI Crude Oil</span>
+        <span class="mini-tag">yfinance (CL=F)</span>
+      </div>
+      <div class="metric-val">80.54 <span class='unit'>USD/bbl</span></div>
+      <div class="metric-chg up">+2.20 (+2.81%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">US 10Y Bond Yield</span>
+        <span class="mini-tag">yfinance (^TNX)</span>
+      </div>
+      <div class="metric-val">4.95%</div>
+      <div class="metric-chg up">+5.4 bps (+1.10%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    </div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Top 10 High-Impact US Investment News</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>Yahoo Finance · Google News Finance · CNBC · MarketWatch · Finnhub News</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <ol class="news-list">
+            <li class="news-item">
+              <span class="news-rank">01</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5" target="_blank" rel="noopener noreferrer">Stock market today: Dow, S&amp;P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Yahoo Finance</strong> · 2026-12-17 21:55 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">02</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html" target="_blank" rel="noopener noreferrer">European Central Bank follows Fed with rate hike after surprise UK hold</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>CNBC Economy</strong> · 2026-12-17 22:09 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">03</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE12NFFKQ2R4WWRNZGxudWpDdWN1dEZRZ0ZHWDk1LXpxbzl4emswQXZlVDdMdFRvanRaMFp4UUQtLU1ENjNoSU5oNkdkdUM2dFdxajR4Ymw5eGU5OHZYa1dzWnVKSzI?oc=5" target="_blank" rel="noopener noreferrer">WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>CEO Economy</strong> · 2026-12-17 06:45 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">04</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5" target="_blank" rel="noopener noreferrer">Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Reuters</strong> · 2026-12-17 03:54 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">05</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTEwcERvOVJ4aENvX01jVVVCQzA5R1N3b2k0ODB5TzB5dS1Ma2xEYmFnLUtzanduMFY4eVd0LTlhcW5IdGFGMDNLZTJIeGt2aERyemlOTGJlY3RfNS1KSThZSFZjSGNaTnBDMTFrWEhjV05VeGkyZTYwYkZyQU0zMmpvajRwNzk0QUlGWnlOTXNIOUFWWlM0cjd1d0tPcGNzLWc?oc=5" target="_blank" rel="noopener noreferrer">U.S. stocks close | Hit by inflation and credit pressures, the Dow and Nasdaq have turned lower for the year! NVIDIA has fallen more than 50% from its all-time high; cybersecurity stocks bucked the trend, with Cloudflare up over 10% and Okta up over 5%; gold</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>富途牛牛</strong> · 2026-12-16 07:04 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">06</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5" target="_blank" rel="noopener noreferrer">Gold rises on bargain hunting; inflation fears keep Fed hike bets alive</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Reuters</strong> · 2026-12-16 00:03 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">07</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5" target="_blank" rel="noopener noreferrer">Bank of England set to raise rates even as slowdown signs gather - Reuters</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Reuters</strong> · 2026-12-17 20:08 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">08</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5" target="_blank" rel="noopener noreferrer">Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Reuters</strong> · 2026-12-17 18:22 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">09</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5" target="_blank" rel="noopener noreferrer">Europe’s major central banks poised to follow the Fed with year-end rate hikes</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>CNBC</strong> · 2026-12-17 08:01 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">10</span>
+              <div class="news-body">
+                <a href="https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html" target="_blank" rel="noopener noreferrer">New York Fed President Williams points to more rate hikes, cites AI&#x27;s impact</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>CNBC Finance</strong> · 2026-12-16 04:34 SGT</div>
+              </div>
+            </li>
+            </ol></section>
+  </div>
+  <div class="region-col">
+    <h2 class="region-title">Singapore &amp; Malaysia</h2>
+    <section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Singapore — STI &amp; Currencies</h3>
+        <div class="badges"><span class="badge badge-warn">DELAYED / EOD</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>yfinance (Yahoo)</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <div class="cards-grid">
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">Straits Times Index (STI)</span>
+        <span class="mini-tag">yfinance (^STI)</span>
+      </div>
+      <div class="metric-val">4,687.85</div>
+      <div class="metric-chg down">-66.95 (-1.41%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">SGD/USD</span>
+        <span class="mini-tag">yfinance (SGDUSD=X)</span>
+      </div>
+      <div class="metric-val">0.7674 <span class='unit'>USD</span></div>
+      <div class="metric-chg down">-0.0017 (-0.22%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">SGD/MYR</span>
+        <span class="mini-tag">yfinance (SGDMYR=X)</span>
+      </div>
+      <div class="metric-val">3.2092 <span class='unit'>MYR</span></div>
+      <div class="metric-chg down">-0.0029 (-0.09%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    </div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Top 10 High-Impact SG Investment News</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>Yahoo Finance SG · Google News SG · CNA · Straits Times</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <ol class="news-list">
+            <li class="news-item">
+              <span class="news-rank">01</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ3BodVBRR2RRUDNObkdsbGRGWWNYa3Y3WFBGUDFPLXN1S3dqN2JfUG9TcXp6YkpPZ3VPLUJ1T1pIUVlvcGVOVzgyZG9DUjZSTno3ZG5YaG4tb2daYVlvYlE1NENkMnBFMVYxdHhBYXhZQjVESGVKMWsyVjhOMnBjNTUxQlJBeWFiYUZXZE1JMlppM3VnTXBCQ1ZpN21IU1pLQzhn?oc=5" target="_blank" rel="noopener noreferrer">DBS slips below S$60 as Singapore banks drag STI lower</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Business Times</strong> · 2026-12-17 10:36 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">02</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzJXV3BJeGZlY0pMeE5VYnlId0FFQ290QUg3Z2dYQWxQNDZmNGNJd040dHdlT0Npbk4zamgweEFpWFgtUlNrVGRaOURiVUtZT1gzc0M3XzIzeFlITnI0ZFRkZDMtNUxWMjJnamxfNVhseDR4OVVIc2pyNXhQRS1EZlY5R2dHMm5JSFdIeXRtZWdsVWltdVFpWjJKeU1neTRLZTltNUtFdVplNnNzemZTMw?oc=5" target="_blank" rel="noopener noreferrer">Singapore banks’ lacklustre showing drags STI; index sinks 1.4%</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Business Times</strong> · 2026-12-17 18:23 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">03</span>
+              <div class="news-body">
+                <a href="https://www.channelnewsasia.com/business/philippine-central-bank-raises-key-interest-rate-25-basis-points-curb-inflation-6722496" target="_blank" rel="noopener noreferrer">Philippine central bank raises key interest rate by 25 basis points to curb inflation</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>CNA Business</strong> · 2026-12-17 14:43 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">04</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/companies-markets/how-spore-furniture-brand-castlery-navigates-tariffs-to-expand-in-us-its-largest-market" target="_blank" rel="noopener noreferrer">Bold moves help Castlery stay profitable amid US trade tariffs</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Straits Times</strong> · 2026-12-16 06:00 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">05</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/temasek-backed-ust-global-said-to-weigh-us1-billion-ipo-in-india" target="_blank" rel="noopener noreferrer">Temasek-backed UST Global said to weigh US$1 billion IPO in India</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Straits Times</strong> · 2026-12-17 21:55 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">06</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxQVVlIUkxUNG9oTm9VbEJidmt6SEJnSmtrYzlXQ3BlTndfS3JqUlp3YzlfdldFYkE1d1VGcFNLT3dYYVNCZjRIVWZkeWRkYWlNZjhWMDROWjJVX19maE5FeHl2bUxlQ1U0Nm5ici1rOVlTdVpTeExZOEJPeExRaW5ZWmpCaWlKTHM0RUZuT0N0VUcyMHRBNE5oTms0WDZvTmU2NENXSEthWmlXc1lCeWhMUk5jLUhtSWlFN0E3ZFJlRXRIWWt4M21hOHRZZjk?oc=5" target="_blank" rel="noopener noreferrer">Singapore’s three big banks close lower as STI hits lowest level since January in Thursday trading</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>联合早报</strong> · 2026-12-17 18:53 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">07</span>
+              <div class="news-body">
+                <a href="https://www.straitstimes.com/business/singapores-three-data-centre-reits-fall-amid-growing-doubts-over-ai-spending" target="_blank" rel="noopener noreferrer">Singapore’s three data centre REITs fall amid growing doubts over AI spending</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Straits Times</strong> · 2026-12-16 18:25 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">08</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdGZSdnlMY3BKMmMybDFoUzlPaHNWVDlVdlRya1lGN2g3cloteE9OZm5QOUVMZnhJaHdGLVVueUNpZmcxdHRvMW5DQThGUnhBdEVzWE8tNkZmRTh0bWxoNm9DUFcxdGJabU9TMm5lUHh0b2hJNlloYzFGaDI2ajVPckJrVWxibFhoeXc4Y2pYdkt4SHJ4MG12aWhpSlpBTjZWYUp5Si1oTXRDY1pOQVBFMjRmdTJEam5sZG9oTHJnRks?oc=5" target="_blank" rel="noopener noreferrer">UOB hits 52-week low, DBS closes 2.2% down at $61.03 as Singapore bank sell-off deepens</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Straits Times</strong> · 2026-12-15 11:10 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">09</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEh4bndST2k4Rnl6NnZMOXdkSlEwenVpQ0VJN0NoLXhObzYxZGx5aHVvNG5jaEliLUtlX2lxZGxOUjNOTUJrYlNtRVA4LUs3ZmVrcGRsa2hJWnB2SGpUNV9sdU5ZdWNGUTZ0NjBac2d5X3RFanBPSG1kUzRwQm1MMG0wOTlUWVNZSTM5TzQ0TUEyVmV3X0dzQjNEaXFoeWRVbGJyVnhWQTBpSUxuRHAxME1jM0lkeThsUm1OcVBmcVctU3dWU0E?oc=5" target="_blank" rel="noopener noreferrer">JP Morgan says Singapore market correction overdone, expects STI to hit 6,000 points in 2027</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Edge Singapore</strong> · 2026-12-17 20:28 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">10</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc2RCNXZ5cm1UbWZIa24ycnA1QkhsbWFQYmJhYkUtazQ4YVNvd0x0Y3RlVTlyUFlhQ0RlVEZLOFpFei1OY2VaVHMzQjg3VGlPdDN6QlJkblQydzkteHhsNUxrRDY3ZHJ3cTliel96cHBrR3h0dzJVdjNGNzVjSGJjNHZSckowZUY5VmhuTnRtLTlLRDhTQTZ5Mi1uTHFnYzVMeHJva2FteDk?oc=5" target="_blank" rel="noopener noreferrer">SGX’s Ng Yao Loong takes stock of Singapore’s EQDP roll-out</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>The Business Times</strong> · 2026-12-17 16:30 SGT</div>
+              </div>
+            </li>
+            </ol></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Malaysia — FBM KLCI</h3>
+        <div class="badges"><span class="badge badge-warn">DELAYED / EOD</span></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>yfinance (^KLSE)</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <div class="cards-grid">
+    <div class="metric-card">
+      <div class="metric-top">
+        <span class="metric-label">FBM KLCI Index</span>
+        <span class="mini-tag">yfinance (^KLSE)</span>
+      </div>
+      <div class="metric-val">1,511.64</div>
+      <div class="metric-chg down">-1.04 (-0.07%)</div>
+      
+      <div class="metric-sub">Close: 2026-12-17</div>
+    </div>
+    </div></section><section class="panel">
+    <div class="panel-head">
+      <div class="panel-title-row">
+        <h3>Top 10 High-Impact MY Investment News</h3>
+        <div class="badges"></div>
+      </div>
+      <div class="panel-meta">
+        <span>Source: <strong>Yahoo Finance MY · Google News MY · Malay Mail</strong></span>
+        <span>Updated: 2026-12-17 22:12 SGT</span>
+      </div>
+    </div>
+    <ol class="news-list">
+            <li class="news-item">
+              <span class="news-rank">01</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/money/2026/12/17/bursa-malaysia-ends-lower-as-weak-participation-offsets-late-buying/247576" target="_blank" rel="noopener noreferrer">Bursa Malaysia ends lower as weak participation offsets late buying</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Malay Mail Money</strong> · 2026-12-17 18:29 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">02</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMisgJBVV95cUxNSnpLWUx1Z2tuTm54cGd5ZEJDLTVHbHZYNTl4Y0pwdGdfb3V2cUVPdnk0VDdJbVM2Y0IyMkQ0Zjdmc0lhS2pDMENIaUpTbmRpRUd2czdvNFU2cGhJSDZfaDVnUW9ydE1uX1c5XzlTUkpjZVhYT1puak94c2FUcVhtano2ZkdmY0VtRWljcHpaMXRzNmdUV1kwc0NtMUczVUNZUEptaDJuUnRUUW5sYk5NdW5HWU50MlowN21peU1CeVVXSFE3d1JOZktINm9kZEN0VFBMTWphSXBXa3JUVTN3clhJbjRaYk9zclJka3RqR001N2JfNXBLMXFWX1RXdnFvUTVDS1VrNGg0R2xfc1JqWHo2OExzVTRhYUJfV3BDbjZzOElVZmlTenZBVTdESTFKSnc?oc=5" target="_blank" rel="noopener noreferrer">Nigeria’s largest listed palm oil producers Okomu Oil Palm Plc (OKOMUOIL) and Presco Plc (PRESCO) face strong headwinds from volatility in international crude palm oil (CPO) prices, elevated input costs and sell-off of the stocks on the Nigerian stock market</a>
+                <div class="news-meta"><span class="imp-tag">HIGH IMPACT</span><strong>Independent Newspaper Nigeria</strong> · 2026-12-17 11:09 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">03</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPclpWck15aGxNbktLTnNZMUhITmFiU1NCSU9WblhpWDBRYUNSalVmRFdNcmFHSFJ2RWR6elh6ME1pSnNET2JjS1piRkNfem0tb1JRV0U3cnhUYlBaQXBwTUdWZzVNOXV6VzRCMEdHZkZrd3I3b1F0emJlNXZ3eFZLNUY5VHFfVGJHUFNCZ21UeGZYM19pLVY3V2NHMUx1R2Q0OUdkOUVVdU9yazJqSXEtSWRsTVlUQms?oc=5" target="_blank" rel="noopener noreferrer">Takaful Malaysia appoints Azim Mithani as new group CEO</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>The Star</strong> · 2026-12-17 13:10 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">04</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMmZhWFlTMV9ZaDFtanIzekhkMERJYkt1Wm1YRjctUzdVQ0RvRHNyaTJNams1dXlWcmFpWEZJX2psTkVhUDhULXg3NnlGM09EOGlzX2d5YWpOZ0NOUFN6dm9kTHlhYUJydlhfdFpycmhzRDgtOEVGdmtNdzMwXzE2bXFNX2pFald4SHM2WVNZMmo0blZZSDdoeVdqb184bWp6cjVJVXgwajc1OUhjM2ZuSkEyTklRekFpSms5SHdBZThOVmRfRFhaUmZfOXhWeHlCd21XZmdKX1Z0ZDJYNDVF?oc=5" target="_blank" rel="noopener noreferrer">Ringgit opens higher against major currencies, lower against US$ as oil prices increase</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>The Star</strong> · 2026-12-17 08:59 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">05</span>
+              <div class="news-body">
+                <a href="https://finance.yahoo.com/healthcare/articles/mhtc-maybank-partner-bring-malaysia-131500459.html?.tsrc=rss" target="_blank" rel="noopener noreferrer">MHTC AND MAYBANK PARTNER TO BRING MALAYSIA HEALTHCARE CLOSER TO ASEAN CUSTOMERS</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Yahoo Finance MY</strong> · 2026-10-15 21:15 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">06</span>
+              <div class="news-body">
+                <a href="https://finance.yahoo.com/markets/stocks/articles/malayan-banking-berhad-just-missed-000250516.html?.tsrc=rss" target="_blank" rel="noopener noreferrer">Malayan Banking Berhad Just Missed Earnings And Its Revenue Numbers Were Weaker Than Expected</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Yahoo Finance MY</strong> · 2026-05-31 08:02 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">07</span>
+              <div class="news-body">
+                <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUVxTG5vZzhNN3lWTjlTOFB3Z1ltX1VpSk9Xa1hYUkhoRHZhTVhDb0ZWOHFickJoU3BVSE8yOHZsZGFXSlNJcVA3THZZc3RBU0NVZ1RwUi11SnNWS2pGaEE3RFRQdHpnWllBSVdDLUVqT3p6cHRKNWxvWUZNRjlpay1CMWhYYkV6ek9RMGViLXc2RXNreGROUE5nYndidTBGdTkw?oc=5" target="_blank" rel="noopener noreferrer">Bursa Malaysia Opens Lower as Nvidia Leadership Crisis Rattles YTL Stocks</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Vocal</strong> · 2026-12-16 21:12 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">08</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/money/2026/12/16/bursa-malaysia-ends-lower-as-external-headwinds-dampen-recovery-prospects/247445" target="_blank" rel="noopener noreferrer">Bursa Malaysia ends lower as external headwinds dampen recovery prospects</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Malay Mail Money</strong> · 2026-12-16 18:30 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">09</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/money/2026/12/16/bursa-malaysia-makes-global-top-50-in-times-sustainable-growth-rankings/247405" target="_blank" rel="noopener noreferrer">Bursa Malaysia makes global top 50 in Time’s sustainable growth rankings</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Malay Mail Money</strong> · 2026-12-16 15:04 SGT</div>
+              </div>
+            </li>
+            
+            <li class="news-item">
+              <span class="news-rank">10</span>
+              <div class="news-body">
+                <a href="https://www.malaymail.com/news/money/2026/12/16/malaysia-wants-its-ships-back-can-budget-2027-tax-breaks-bring-fleets-home/247345" target="_blank" rel="noopener noreferrer">Malaysia wants its ships back: Can Budget 2027 tax breaks bring fleets home?</a>
+                <div class="news-meta"><span class="imp-tag">KEY MOVE</span><strong>Malay Mail Money</strong> · 2026-12-16 10:12 SGT</div>
+              </div>
+            </li>
+            </ol></section>
+  </div>
+</main>
+<footer>
+  Static morning snapshot generated via GitHub Actions. No live API calls or API keys are embedded in this file.
+</footer>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var btn = document.getElementById("themeToggle");
+    var saved = localStorage.getItem("brief-theme");
+    if (saved) root.setAttribute("data-theme", saved);
+    btn.addEventListener("click", function () {
+      var dark = root.getAttribute("data-theme") === "dark" ||
+        (!root.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var next = dark ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("brief-theme", next);
+    });
+  })();
+</script>
+</body>
+</html>
