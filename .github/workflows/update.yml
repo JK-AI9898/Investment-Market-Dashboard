@@ -1,0 +1,35 @@
+name: Update Morning Dashboard
+
+on:
+  schedule:
+    - cron: '30 22 * * *' # 22:30 UTC = 6:30 AM SGT/MYT daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install packages
+        run: pip install requests feedparser python-dotenv tzdata yfinance
+      - name: Fetch data and build dashboard
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: |
+          python morning_dashboard.py
+          cp dashboard.html index.html
+      - name: Save updated dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          if [ -f cache.json ]; then git add cache.json; fi
+          git diff --staged --quiet || git commit -m "Update morning dashboard"
+          git push
