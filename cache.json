@@ -6,12 +6,12 @@
       {
         "key": "sp500",
         "label": "S&P 500",
-        "price": 7378.43994140625,
-        "change": 29.27978515625,
-        "pct_change": 0.39840994799044316,
+        "price": 7430.93017578125,
+        "change": 52.490234375,
+        "pct_change": 0.7114001711992785,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (^GSPC)",
         "is_vix": false,
         "is_yield": false
@@ -19,12 +19,12 @@
       {
         "key": "nasdaq",
         "label": "Nasdaq Composite",
-        "price": 25028.962890625,
-        "change": 11.68359375,
-        "pct_change": 0.046702095824862296,
+        "price": 25187.150390625,
+        "change": 158.189453125,
+        "pct_change": 0.6320256502857471,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (^IXIC)",
         "is_vix": false,
         "is_yield": false
@@ -32,12 +32,12 @@
       {
         "key": "dji",
         "label": "Dow Jones (DJI)",
-        "price": 50106.4609375,
-        "change": 306.6328125,
-        "pct_change": 0.6157306642310827,
+        "price": 50539.1484375,
+        "change": 432.6875,
+        "pct_change": 0.8635363422288199,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (^DJI)",
         "is_vix": false,
         "is_yield": false
@@ -45,12 +45,12 @@
       {
         "key": "gold",
         "label": "Gold (XAU/USD)",
-        "price": 3641.39990234375,
-        "change": 34.099853515625,
-        "pct_change": 0.9453012794625373,
+        "price": 3646.699951171875,
+        "change": 28.099853515625,
+        "pct_change": 0.776539345528265,
         "unit": "USD/oz",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (GC=F)",
         "is_vix": false,
         "is_yield": false
@@ -58,12 +58,12 @@
       {
         "key": "dxy",
         "label": "DXY Index",
-        "price": 106.34100341796875,
-        "change": 0.180999755859375,
-        "pct_change": 0.17049712661603594,
+        "price": 106.06400299072266,
+        "change": -0.305999755859375,
+        "pct_change": -0.2876748594135085,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (DX-Y.NYB)",
         "is_vix": false,
         "is_yield": false
@@ -71,12 +71,12 @@
       {
         "key": "vix",
         "label": "VIX Volatility",
-        "price": 15.680000305175781,
-        "change": -1.3199996948242188,
-        "pct_change": -7.764704087201286,
+        "price": 14.819999694824219,
+        "change": -0.8600006103515625,
+        "pct_change": -5.484697663352,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (^VIX)",
         "is_vix": true,
         "is_yield": false
@@ -84,12 +84,12 @@
       {
         "key": "cocoa",
         "label": "Cocoa Price",
-        "price": 5743.0,
+        "price": 5692.0,
         "change": null,
         "pct_change": null,
         "unit": "USD/MT",
         "decimals": 0,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (CC=F)",
         "is_vix": false,
         "is_yield": false
@@ -97,26 +97,26 @@
       {
         "key": "fcpo",
         "label": "FCPO (Palm Oil)",
-        "price": 1070.0,
-        "change": 4.5,
-        "pct_change": 0.4223369310183012,
+        "price": 1067.5,
+        "change": -2.5,
+        "pct_change": -0.23364485981308408,
         "unit": "USD/MT",
         "decimals": 0,
-        "as_of": "Close: 2026-12-22",
+        "as_of": "Close: 2026-12-23",
         "tag": "yfinance (CPO=F)",
         "is_vix": false,
         "is_yield": false,
-        "extra_note": "≈ MYR 4,458/MT (USD/MYR 4.166)"
+        "extra_note": "≈ MYR 4,435/MT (USD/MYR 4.155)"
       },
       {
         "key": "wti",
         "label": "WTI Crude Oil",
-        "price": 81.18000030517578,
-        "change": -3.1599960327148438,
-        "pct_change": -3.7467348469579935,
+        "price": 80.93000030517578,
+        "change": -0.3600006103515625,
+        "pct_change": -0.4428596460783139,
         "unit": "USD/bbl",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (CL=F)",
         "is_vix": false,
         "is_yield": false
@@ -125,11 +125,11 @@
         "key": "us10y",
         "label": "US 10Y Bond Yield",
         "price": 5.0279998779296875,
-        "change": 0.017999649047851562,
-        "pct_change": 0.3592744156793949,
+        "change": 0.0,
+        "pct_change": 0.0,
         "unit": "%",
         "decimals": 2,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (^TNX)",
         "is_vix": false,
         "is_yield": true
@@ -139,20 +139,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   },
   "us_news": {
     "source": "Yahoo Finance · Google News Finance · CNBC · MarketWatch · Finnhub News",
     "delayed": false,
     "items": [
       {
-        "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
-        "source": "FXStreet",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82am",
-        "ts": 1797996219.0,
-        "published_sgt": "2026-12-23 11:23 SGT",
-        "score": 20.5,
+        "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+        "source": "Bloomberg.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5\" ",
+        "ts": 1798138601.0,
+        "published_sgt": "2026-12-25 02:56 SGT",
+        "score": 21.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+        "source": "Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5\" target=",
+        "ts": 1798130007.0,
+        "published_sgt": "2026-12-25 00:33 SGT",
+        "score": 21.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -162,87 +172,77 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwJBVV95cUxNQmtDQ0RPSWpIdzdhTk81cFlHWmV6cnFQS1loYndUM0NxaGFZeEdVOGptMVdIMGVZVmNPREtWeGttSlVPUmVpX3laOXRuV1BTMjh0elM1RjA1RV9UZFV0N3RuNkRuRDRXNWZhWm0tRGlxX3k2T0NKbUE2V3YxR3c2NmtGWEN1ajFDc0c2R25NZGplRTh4VUhxYU91NHhSSHdEanFsQkhCSk1jSVktTzYyN0dTZnNfeE1uTj",
         "ts": 1797981177.0,
         "published_sgt": "2026-12-23 07:12 SGT",
-        "score": 20.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTdrV2Rmd2ZROXhWQTVWQkZ5WUNmVmVidVRmVWpMY3J1UnNqWVNEcXBsSlBWRXZna20yaUg0VmpySzkzX2IzeGlmdkZoTjdsWlgwSkdIZ183TXFBejVPaXQxX1Z3UzVQRnkwcmRPTWdRb2htS3VKb3hwN01nbmt2MjBoMkRMVG1MMXlTZUJjZGVHQUNpSm03ZnZOOTlFRkRpSzE2QzFmTUk5dkpHZUIyb3FERDdjS29pblZrSg?oc=5",
-        "source": "Kitco",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTdrV2Rmd2ZROXhWQTVWQkZ5WUNmVmVidVRmVWpMY3J1UnNqWVNEcXBsSlBWRXZna20yaUg0VmpySzkzX2IzeGlmdkZoTjdsWlgwSkdIZ183TXFBejVPaXQxX1Z3UzVQRnkwcmRPTWdRb2htS3VKb3hwN01nbmt2MjBoMkRMVG1MMXlTZUJjZGVHQUNpSm03ZnZOOTlFRkRpSzE2QzFmTUk5dkpHZUIyb3FERDdjS29pbl",
-        "ts": 1797947467.0,
-        "published_sgt": "2026-12-22 21:51 SGT",
         "score": 19.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Stock Market Today: Dow Rises 90 Points, Nasdaq Falls 0.64% as China Chip Curbs and Hot Inflation Hit Tech",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEtvUUo5ZWZySXVDYVZZaGwzV2xUT2d6NDM4NG04b2JCQU1XYmlKWmo4X2N4R0JjZk5hNjR6XzR2NWJsU3J4MzVvUzUxZ2hwR3dPand2QjNtTmQ4X2xWMXczLUxHbW5jNXN5Nm5iOW5HX2hBMExkVDNtTExIUjF6WGM1TTl1LUtzeFN5eXJLUnRhb3lHUjZmLU9kWng5OXNjVzMxU0cxN3BoYUN5U2dZbw?oc=5",
-        "source": "Around Prague",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNNEtvUUo5ZWZySXVDYVZZaGwzV2xUT2d6NDM4NG04b2JCQU1XYmlKWmo4X2N4R0JjZk5hNjR6XzR2NWJsU3J4MzVvUzUxZ2hwR3dPand2QjNtTmQ4X2xWMXczLUxHbW5jNXN5Nm5iOW5HX2hBMExkVDNtTExIUjF6WGM1TTl1LUtzeFN5eXJLUnRhb3lHUjZmLU9kWng5OXNjVzMxU0cxN3BoYUN5U2dZbw?oc=5\" targe",
-        "ts": 1798038812.0,
-        "published_sgt": "2026-12-23 23:13 SGT",
+        "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+        "source": "Reuters",
+        "summary": "Dollar gains as inflation, growth data back Fed hike bets  Reuters",
+        "ts": 1798055016.0,
+        "published_sgt": "2026-12-24 03:43 SGT",
         "score": 18.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-        "source": "Reuters",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5\" target=\"_blank\">Gasoline tempers mon",
-        "ts": 1798051158.0,
-        "published_sgt": "2026-12-24 02:39 SGT",
-        "score": 18.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/?.tsrc=rss",
-        "source": "Yahoo Finance",
-        "summary": "Wall Street regained momentum as falling oil prices and a recovery in technology stocks helped lift major indexes despite lingering inflation and trade concerns.",
-        "ts": 1798064378.0,
-        "published_sgt": "2026-12-24 06:19 SGT",
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-        "source": "CNBC Economy",
-        "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-        "ts": 1798038966.0,
-        "published_sgt": "2026-12-23 23:16 SGT",
-        "score": 17.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
-        "source": "Livemint",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMl",
-        "ts": 1798007021.0,
-        "published_sgt": "2026-12-23 14:23 SGT",
-        "score": 17.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Gold drops as U.S. data bolsters case for Fed rate hikes",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
-        "source": "CNBC",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aG",
-        "ts": 1798001160.0,
-        "published_sgt": "2026-12-23 12:46 SGT",
+        "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
+        "source": "Investing.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWX",
+        "ts": 1798083607.0,
+        "published_sgt": "2026-12-24 11:40 SGT",
         "score": 16.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "LMCI Completes Acquisition of the Cullaton Gold Project and Closes Private Placement of C$22.7 Million",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/lmci-completes-acquisition-cullaton-gold-212500070.html?.tsrc=rss",
+        "title": "Gold Gains Ground Above $3,600 But Hawkish Fed Outlook Remains A Headwind - TalkMarkets",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xZ2d2VDE2R2VaMnZGQ3RIbjEwbG56YjdJTEI4NFFidzJKcVNqQ3RzR3dNS1BURU9hM2Uw?oc=5",
+        "source": "Howl.link",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xZ2d2VDE2R2VaMnZGQ3RIbjEwbG56YjdJTEI4NFFidzJKcVNqQ3RzR3dNS1BURU9hM2Uw?oc=5\" target=\"_blank\">Gold Gains Ground Above $3,600 But Hawkish Fed Outlook Remains A Headwind - TalkMarkets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
+        "ts": 1798136100.0,
+        "published_sgt": "2026-12-25 02:15 SGT",
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y)",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDZWUk1GWENPZU9UZFQydUkzTU5vV2pCUjE1YVhZYW5kWGs2THI1QXhsb0hncHdQVS1iVHM3MWk2SnFTeDhOZk03dVhQOHVaQWxBWU1OWDZaeDdRb05aQTlqNDZNcUtHMl9kcy00YTYxeVViY1g2a3lMTzNwTGs3ZXlEMVl1TERkQUVaZWZla1NsOUptd0VITEtjX3J0U195VzMwUV9ZV3JUcUZVZlhUWTI2Q0pwUQ?oc=5",
+        "source": "Seeking Alpha",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQWDZWUk1GWENPZU9UZFQydUkzTU5vV2pCUjE1YVhZYW5kWGs2THI1QXhsb0hncHdQVS1iVHM3MWk2SnFTeDhOZk03dVhQOHVaQWxBWU1OWDZaeDdRb05aQTlqNDZNcUtHMl9kcy00YTYxeVViY1g2a3lMTzNwTGs3ZXlEMVl1TERkQUVaZWZla1NsOUptd0VITEtjX3J0U195VzMwUV9ZV3JUcUZVZlhUWTI2Q0pwUQ?oc=",
+        "ts": 1798124498.0,
+        "published_sgt": "2026-12-24 23:01 SGT",
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+        "source": "CNBC Finance",
+        "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+        "ts": 1797623660.0,
+        "published_sgt": "2026-12-19 03:54 SGT",
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-usa-rare-earth-rises-as-u-s-china-trade-remains-in-focus/?.tsrc=rss",
         "source": "Yahoo Finance",
-        "summary": "Acquisition and financing establish a well-capitalized Canadian gold exploration and development company focused on advancing a historically producing, high-grade gold project in NunavutVancouver, British Columbia--(Newsfile Corp. - December 23, 2026) - Laurentian Mountains Canadian Investments Limi",
-        "ts": 1798061100.0,
-        "published_sgt": "2026-12-24 05:25 SGT",
-        "score": 16.0,
+        "summary": "Today, Dec. 24, 2026, shares traded on heavy volume, extending a wild week as investors weigh trade-truce talk against export restrictions.",
+        "ts": 1798150709.0,
+        "published_sgt": "2026-12-25 06:18 SGT",
+        "score": 14.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+        "source": "Reuters",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1",
+        "ts": 1798142513.0,
+        "published_sgt": "2026-12-25 04:01 SGT",
+        "score": 14.5,
         "impact": "HIGH IMPACT"
       }
     ],
@@ -250,7 +250,7 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   },
   "sg_market": {
     "source": "yfinance (Yahoo)",
@@ -258,32 +258,32 @@
     "items": [
       {
         "label": "Straits Times Index (STI)",
-        "price": 4774.39013671875,
-        "change": 68.9599609375,
-        "pct_change": 1.4655399902103632,
+        "price": 4806.1201171875,
+        "change": 22.10009765625,
+        "pct_change": 0.46195662990589703,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-21",
+        "as_of": "Close: 2026-12-23",
         "tag": "yfinance (^STI)"
       },
       {
         "label": "SGD/USD",
-        "price": 0.7687104344367981,
-        "change": -0.00015366077423095703,
-        "pct_change": -0.019985427228043726,
+        "price": 0.7701194286346436,
+        "change": 0.0011962056159973145,
+        "pct_change": 0.15556892810458225,
         "unit": "USD",
         "decimals": 4,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (SGDUSD=X)"
       },
       {
         "label": "SGD/MYR",
-        "price": 3.204200029373169,
-        "change": -0.011379003524780273,
-        "pct_change": -0.3538710573854336,
+        "price": 3.202399969100952,
+        "change": -0.003055095672607422,
+        "pct_change": -0.09530926532652052,
         "unit": "MYR",
         "decimals": 4,
-        "as_of": "Close: 2026-12-23",
+        "as_of": "Close: 2026-12-24",
         "tag": "yfinance (SGDMYR=X)"
       }
     ],
@@ -291,40 +291,30 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   },
   "sg_news": {
     "source": "Yahoo Finance SG · Google News SG · CNA · Straits Times",
     "delayed": false,
     "items": [
       {
-        "title": "Economists reiterate MAS hold call after November core inflation beats expectations",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9jRHcwOHczQnVEcXV3OUJGa2dSY2FKamFrNHBHbTZ6dEEwazNTNDBLZmI0ZWNPdnJEeGRXRTc2TTU2NnlSdURoTjRqY19TUkR1eDc1dW1XWVlmNnIzX3RYZlFmMWlJcXktUlRudjlpUWcyR2FXWmw5UW9QRGp6TU0xX0Z3WFhBNlZIdkkwcjdOOVpOb01YYWlGU2xKRFZSeVlVeG13LTFwYml0NC1OSERBVlVKal91bHdEWHppRi1wR0Va?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPbm9jRHcwOHczQnVEcXV3OUJGa2dSY2FKamFrNHBHbTZ6dEEwazNTNDBLZmI0ZWNPdnJEeGRXRTc2TTU2NnlSdURoTjRqY19TUkR1eDc1dW1XWVlmNnIzX3RYZlFmMWlJcXktUlRudjlpUWcyR2FXWmw5UW9QRGp6TU0xX0Z3WFhBNlZIdkkwcjdOOVpOb01YYWlGU2xKRFZSeVlVeG13LTFwYml0NC1OSERBVlVKal91bH",
-        "ts": 1798022400.0,
-        "published_sgt": "2026-12-23 18:40 SGT",
-        "score": 16.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Singapore shares rise as banks gain; STI up 0.5%",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1hMaGxTVmhLUjh6cTFEZ1Q3SEswTWxxYXNtTmp6QmxrT29ESFRZU2wxSEROSmlqbGlLMngtUVRpbUl3ZGVIdmVhX2NoaTJGLWZDbWFMVmxZRDNiUTE0OERNOGxGMjNrTGNrZjk3QUh1WDZYdkRKTUZiekRvVjRYYl9Ud2owYk9YUW1FYmRYcHV6cjdhcGc?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1hMaGxTVmhLUjh6cTFEZ1Q3SEswTWxxYXNtTmp6QmxrT29ESFRZU2wxSEROSmlqbGlLMngtUVRpbUl3ZGVIdmVhX2NoaTJGLWZDbWFMVmxZRDNiUTE0OERNOGxGMjNrTGNrZjk3QUh1WDZYdkRKTUZiekRvVjRYYl9Ud2owYk9YUW1FYmRYcHV6cjdhcGc?oc=5\" target=\"_blank\">Singapore shares rise as",
-        "ts": 1798021320.0,
-        "published_sgt": "2026-12-23 18:22 SGT",
-        "score": 16.5,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
-        "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
-        "source": "The Straits Times",
-        "summary": "<p>Preliminary data showed the Dow Jones Industrial Average rose 314.56 points, or 0.63%, to 50,095.79.</p>",
-        "ts": 1798060977.0,
-        "published_sgt": "2026-12-24 05:22 SGT",
+        "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+        "url": "https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
+        "source": "CNA Business",
+        "summary": "Wall Street closes higher for the week as megacap gains and a six-month US-China trade truce lift sentiment in the shortened Christmas Eve session.",
+        "ts": 1798148629.0,
+        "published_sgt": "2026-12-25 05:43 SGT",
         "score": 14.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Singapore Shares Close Higher Ahead of Christmas Holiday; IPS Securex Zooms 24%",
+        "url": "https://sg.finance.yahoo.com/news/singapore-shares-close-higher-ahead-043835574.html?.tsrc=rss",
+        "source": "Yahoo Finance SG",
+        "summary": "Singapore shares closed in the green in Thursday's half-day trading, tracking broader regional gains",
+        "ts": 1798087115.0,
+        "published_sgt": "2026-12-24 12:38 SGT",
+        "score": 13.0,
         "impact": "HIGH IMPACT"
       },
       {
@@ -334,17 +324,17 @@
         "summary": "<p>Singapore’s blue-chip stocks, smaller listed companies and assets like T-bills could be worth a look.</p>",
         "ts": 1798001100.0,
         "published_sgt": "2026-12-23 12:45 SGT",
-        "score": 14.5,
+        "score": 13.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "2026 Year-in-Review: 7 SGX Temasek-Linked Blue Chips That Hiked Dividends",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblo4QUNLeEtWZlJfeW0wMTBWU09Pa0RUWFlJMkZjQjBKR0RKVjNlbkJtRGY1Yi1GODBDTXlZNVBERHE3RE4xTVAzSzRwR0dac1AwYU00RXYzMEkzZWZlZG0tMU5PcEhmSFVNWmo2YzBJU1NWQWxmQXY3dFQ4YTVJNDRiemt1UUpOaWU0b1ZNSEZ5QXJSSWk5MV9ldzN0MlNzUUpDZjJwSnk?oc=5",
-        "source": "The Smart Investor",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblo4QUNLeEtWZlJfeW0wMTBWU09Pa0RUWFlJMkZjQjBKR0RKVjNlbkJtRGY1Yi1GODBDTXlZNVBERHE3RE4xTVAzSzRwR0dac1AwYU00RXYzMEkzZWZlZG0tMU5PcEhmSFVNWmo2YzBJU1NWQWxmQXY3dFQ4YTVJNDRiemt1UUpOaWU0b1ZNSEZ5QXJSSWk5MV9ldzN0MlNzUUpDZjJwSnk?oc=5\" target=\"_blank\">",
-        "ts": 1797996600.0,
-        "published_sgt": "2026-12-23 11:30 SGT",
-        "score": 13.5,
+        "title": "Wall St ends higher on Nvidia, but trade choppy as inflation data spurs caution",
+        "url": "https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution",
+        "source": "The Straits Times",
+        "summary": "<p>Preliminary data showed the Dow Jones Industrial Average rose 314.56 points, or 0.63%, to 50,095.79.</p>",
+        "ts": 1798060977.0,
+        "published_sgt": "2026-12-24 05:22 SGT",
+        "score": 11.5,
         "impact": "HIGH IMPACT"
       },
       {
@@ -354,55 +344,67 @@
         "summary": "<p>Overall inflation rose year on year to 2.3% in November, driven by higher private transport, services and food inflation.</p>",
         "ts": 1798003522.0,
         "published_sgt": "2026-12-23 13:25 SGT",
-        "score": 13.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "MAS narrows 2026 core inflation forecast to 1.7%",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkM3S3N0Vko4TDVmMzRxZmh5a05FejNrOTVEVEJqeGdCbExYLV9GSUNoeXhDV1hfd2FWdGhkdl82VWtsdDNFYmI1eVVCaU9WSWtubnV3Q045R1RnTk1rcEJKVXBRdmdKQnBtVnhub2RITERycVlaTEh1WnFkRlhtSzZ3RFpkWmhhZHRxZGplbFY?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxORkM3S3N0Vko4TDVmMzRxZmh5a05FejNrOTVEVEJqeGdCbExYLV9GSUNoeXhDV1hfd2FWdGhkdl82VWtsdDNFYmI1eVVCaU9WSWtubnV3Q045R1RnTk1rcEJKVXBRdmdKQnBtVnhub2RITERycVlaTEh1WnFkRlhtSzZ3RFpkWmhhZHRxZGplbFY?oc=5\" target=\"_blank\">MAS narrows 2026 core inflation ",
-        "ts": 1798002000.0,
-        "published_sgt": "2026-12-23 13:00 SGT",
-        "score": 13.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "From Boon Teck to boardroom: DBS chairman Peter Seah bids goodbye to banking",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmhQOWZDNUc1SW1HZGRHOWJLUDZ4TlBaSEVlcV8zd1p2VnN1aUtENkRFdG5tWVRYSVhUa21xQ0x0dTBhc3NCcU5CMjBCcmdLY3RPYjF0UERsVjlvWjZIWGtlUHRHVm0xSVlWdlBSTnlJd1Q3V0R0U2VVb1Q1VWxJVXJqWFF3OTYwMmloOXBGMGZObFVzN3VMbVlPb0xuUVV6RmtNdENCMlhCM2M?oc=5",
-        "source": "The Business Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmhQOWZDNUc1SW1HZGRHOWJLUDZ4TlBaSEVlcV8zd1p2VnN1aUtENkRFdG5tWVRYSVhUa21xQ0x0dTBhc3NCcU5CMjBCcmdLY3RPYjF0UERsVjlvWjZIWGtlUHRHVm0xSVlWdlBSTnlJd1Q3V0R0U2VVb1Q1VWxJVXJqWFF3OTYwMmloOXBGMGZObFVzN3VMbVlPb0xuUVV6RmtNdENCMlhCM2M?oc=5\" target=\"_bla",
-        "ts": 1797995040.0,
-        "published_sgt": "2026-12-23 11:04 SGT",
-        "score": 13.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Chart USD/SGD Update: Cautious trade - studies under pressure",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFpYRTIzQ2Nncm5jSDVmd0lzV3lDU1A1d0VXaDRGZzJqMk9uZHJKM1RHcDQzYjVJQnhTc0tBVERtbXNJckt6VkRXZUhJTU5SMzBYcWZPSG9oaVRCZncwOTJnYjkyZ3BZV2toVzlzTTJNTDd4SWxZbS1BTVNXZ1prd3JZM1JKTXBFbzhEbkQxSVhURWkzRGdvN2dIZy1lNGxz?oc=5",
-        "source": "Continuum Economics",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFpYRTIzQ2Nncm5jSDVmd0lzV3lDU1A1d0VXaDRGZzJqMk9uZHJKM1RHcDQzYjVJQnhTc0tBVERtbXNJckt6VkRXZUhJTU5SMzBYcWZPSG9oaVRCZncwOTJnYjkyZ3BZV2toVzlzTTJNTDd4SWxZbS1BTVNXZ1prd3JZM1JKTXBFbzhEbkQxSVhURWkzRGdvN2dIZy1lNGxz?oc=5\" target=\"_blank\">Chart USD/S",
-        "ts": 1798046760.0,
-        "published_sgt": "2026-12-24 01:26 SGT",
         "score": 11.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
-        "url": "https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027",
+        "title": "Temasek's Mapletree said to have filed for Singapore IPO",
+        "url": "https://sg.finance.yahoo.com/news/temaseks-mapletree-said-filed-singapore-023016954.html?.tsrc=rss",
+        "source": "Yahoo Finance SG",
+        "summary": "Mapletree oversees private funds and three listed real estate investment trusts in Singapore, as well as office assets in elsewhere.",
+        "ts": 1796956216.0,
+        "published_sgt": "2026-12-11 10:30 SGT",
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+        "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1798152444.0,
+        "published_sgt": "2026-12-25 06:47 SGT",
+        "score": 11.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "4 tips to shop and still be eco-friendly",
+        "url": "https://www.straitstimes.com/business/invest/4-tips-to-shop-and-still-be-eco-friendly",
         "source": "The Straits Times",
-        "summary": "<p>The determination to contain inflation could run into governments’ desire for cheap borrowing.</p>",
-        "ts": 1797919200.0,
-        "published_sgt": "2026-12-22 14:00 SGT",
-        "score": 11.5,
+        "summary": "<p>Buying from those who support good causes can spur more retailers to be greener.</p>",
+        "ts": 1798146000.0,
+        "published_sgt": "2026-12-25 05:00 SGT",
+        "score": 11.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "US state attorneys general urge regulators to reject Dave's bank charter bid",
+        "url": "https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
+        "source": "CNA Business",
+        "summary": "",
+        "ts": 1798141961.0,
+        "published_sgt": "2026-12-25 03:52 SGT",
+        "score": 11.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?oc=5",
+        "source": "Reuters",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjZaT19aUWotZWlvS2QtUlNGamt5YVJsWkpHUUE2T3RUY3ZuNUVlcXhRSURFNkhqNXBVeVYtUzBSUFc0Uk5HaUticm5jbVpwOTF1bkZXd0FuRFJDTC1kWkFWNTAwa0JRN0JoREQ2eFZ3SGZ4a2ZZMW5hcGFRbHRjX3FXZElmX0NIN1dEZncwUmZrTzAzUFJYV2ZobnM1Qmo3SDVlX0s1eWctX25TcHZrTmR3?o",
+        "ts": 1798132014.0,
+        "published_sgt": "2026-12-25 01:06 SGT",
+        "score": 11.0,
         "impact": "HIGH IMPACT"
       }
     ],
-    "notes": [],
+    "notes": [
+      "Google News SG Finance: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28SGX%20OR%20%22Straits%20Times%20Index%22%20OR%20STI%20OR%20MAS%20OR%20%22Singapore%20stocks%22%20OR%20%22Singapore%20REIT%22%20OR%20SGD%20OR%20DBS%20OR%20OCBC%20OR%20UOB%29%20when%3A3d&hl=en-SG&gl=SG&ceid=SG:en"
+    ],
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   },
   "my_market": {
     "source": "yfinance (^KLSE)",
@@ -410,12 +412,12 @@
     "items": [
       {
         "label": "FBM KLCI Index",
-        "price": 1509.6700439453125,
-        "change": -6.8099365234375,
-        "pct_change": -0.4490620787049574,
+        "price": 1536.77001953125,
+        "change": 10.4500732421875,
+        "pct_change": 0.6846581064209202,
         "unit": "",
         "decimals": 2,
-        "as_of": "Close: 2026-12-21",
+        "as_of": "Close: 2026-12-23",
         "tag": "yfinance (^KLSE)"
       }
     ],
@@ -423,22 +425,12 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   },
   "my_news": {
     "source": "Yahoo Finance MY · Google News MY · Malay Mail",
     "delayed": false,
     "items": [
-      {
-        "title": "Bursa Malaysia slips below 1,510 as profit-taking weighs on early trade",
-        "url": "https://www.malaymail.com/news/money/2026/12/22/bursa-malaysia-slips-below-1510-as-profit-taking-weighs-on-early-trade/248069",
-        "source": "Malay Mail Money",
-        "summary": "KUALA LUMPUR, Dec 22 — Bursa Malaysia continued its downward trend in early trading today, amid mild profit-taking and d...",
-        "ts": 1797904860.0,
-        "published_sgt": "2026-12-22 10:01 SGT",
-        "score": 15.5,
-        "impact": "HIGH IMPACT"
-      },
       {
         "title": "Bursa Malaysia braces for quiet Christmas week, FBM KLCI expected to trade between 1,500 and 1,520",
         "url": "https://www.malaymail.com/news/money/2026/12/19/bursa-malaysia-braces-for-quiet-christmas-week-fbm-klci-expected-to-trade-between-1500-and-1520/247816",
@@ -450,82 +442,92 @@
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Bursa Malaysia Rebounds On Bargain Hunting In Financial Stocks",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Y0pXSDZnVnBOUUVUYnNlMDRGcXI5cUFpTTdicVkxY29jZHVYM2RFOEFLZTZnbWE4QUxKbDUyZlk3V0pYWENoUllELXNIdXoxN0dEUw?oc=5",
-        "source": "BernamaBiz",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Y0pXSDZnVnBOUUVUYnNlMDRGcXI5cUFpTTdicVkxY29jZHVYM2RFOEFLZTZnbWE4QUxKbDUyZlk3V0pYWENoUllELXNIdXoxN0dEUw?oc=5\" target=\"_blank\">Bursa Malaysia Rebounds On Bargain Hunting In Financial Stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BernamaBiz</f",
-        "ts": 1797962296.0,
-        "published_sgt": "2026-12-23 01:58 SGT",
+        "title": "Bursa Malaysia slips in early trade on profit-taking",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUUzQTBKcG9YdTkwQ3ZXSEtkSmstM0NFYkRtbTJhbk9iLVoxZ1FzOVBmemtha3hsMmg2bFY0bXZpV3JNVzZIRG0ybnd0eDM1X05kdjFvdDBDV1NWZW1UQmpESFU5NHNkbndKcHJ6ZE5ORHUweU5MbkphRXByYThaaXNiYlpndk04QlcxSlM0T2Z3TVRmTUxyMW9pa2VnZ0k?oc=5",
+        "source": "The Malaysian Reserve",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUUzQTBKcG9YdTkwQ3ZXSEtkSmstM0NFYkRtbTJhbk9iLVoxZ1FzOVBmemtha3hsMmg2bFY0bXZpV3JNVzZIRG0ybnd0eDM1X05kdjFvdDBDV1NWZW1UQmpESFU5NHNkbndKcHJ6ZE5ORHUweU5MbkphRXByYThaaXNiYlpndk04QlcxSlM0T2Z3TVRmTUxyMW9pa2VnZ0k?oc=5\" target=\"_blank\">Bursa Malays",
+        "ts": 1797909467.0,
+        "published_sgt": "2026-12-22 11:17 SGT",
+        "score": 15.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bursa Malaysia wraps up Christmas Eve in the green, KLCI rises for third straight session",
+        "url": "https://www.malaymail.com/news/money/2026/12/24/bursa-malaysia-wraps-up-christmas-eve-in-the-green-klci-rises-for-third-straight-session/248380",
+        "source": "Malay Mail Money",
+        "summary": "KUALA LUMPUR, Dec 24 — Bursa Malaysia ended the week on a positive note ahead of the Christmas holiday, extending its ga...",
+        "ts": 1798109280.0,
+        "published_sgt": "2026-12-24 18:48 SGT",
+        "score": 13.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Palm Oil Prices Ease in Malaysia, 24 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHpaenlPNGFYSldRRjMta3lFWUpvS1pXY252amZlN3FoVzQwTjhOOHlzMExtWjVMSzRMY2RHY1BhTnl2S3FBNmNucF9kM1BCZEhpYWJfeVV3MFk2OFlaUXpUMHRwMkZKcmp1d3Q0NUV2YVZvZUlvczdrUndWTlR4eVJVWjVPTzZyTklZUy1vSXg?oc=5",
+        "source": "CMB News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQTHpaenlPNGFYSldRRjMta3lFWUpvS1pXY252amZlN3FoVzQwTjhOOHlzMExtWjVMSzRMY2RHY1BhTnl2S3FBNmNucF9kM1BCZEhpYWJfeVV3MFk2OFlaUXpUMHRwMkZKcmp1d3Q0NUV2YVZvZUlvczdrUndWTlR4eVJVWjVPTzZyTklZUy1vSXg?oc=5\" target=\"_blank\">Palm Oil Prices Ease in Malaysia",
+        "ts": 1798098373.0,
+        "published_sgt": "2026-12-24 15:46 SGT",
         "score": 11.5,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Ringgit extends gains against US dollar ahead of key inflation data",
-        "url": "https://www.malaymail.com/news/money/2026/12/23/ringgit-extends-gains-against-us-dollar-ahead-of-key-inflation-data/248254",
+        "title": "Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IMzZiYThnT1ZXWXJ3V1R0b3k5dDhzSGRfTW9ILXRUVEZYbHc2R2xWM1VOTWxTM3E3Y3FVbHVGUkloZDl3MlBqQjBuaWFDV0FE?oc=5",
+        "source": "The Edge Malaysia",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IMzZiYThnT1ZXWXJ3V1R0b3k5dDhzSGRfTW9ILXRUVEZYbHc2R2xWM1VOTWxTM3E3Y3FVbHVGUkloZDl3MlBqQjBuaWFDV0FE?oc=5\" target=\"_blank\">Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+        "ts": 1798040698.0,
+        "published_sgt": "2026-12-23 23:44 SGT",
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bursa Malaysia's alternate website briefly goes offline for scheduled maintenance two days after main site restriction",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84MmFPX3V6WDRiMkhab3dZSTQ0VnJrZDRINEx0UGZTSUF3TUFnVlZRRkd2eFFVV0FkTy1Eam9TR2UybGV3TFpCWTlkTkJzTGl1?oc=5",
+        "source": "The Edge Malaysia",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE84MmFPX3V6WDRiMkhab3dZSTQ0VnJrZDRINEx0UGZTSUF3TUFnVlZRRkd2eFFVV0FkTy1Eam9TR2UybGV3TFpCWTlkTkJzTGl1?oc=5\" target=\"_blank\">Bursa Malaysia's alternate website briefly goes offline for scheduled maintenance two days after main site rest",
+        "ts": 1798030501.0,
+        "published_sgt": "2026-12-23 20:55 SGT",
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bursa Malaysia opens slightly higher, defying weaker Wall Street cues",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGlFS1QxLWVqbUs5dlVJTUZYNHp1akhERlN1ZHRCSXpZUFU3T3hIdGZfMjlISFpXR3lmRWFoalpkZTQ3WWZUdF9VVVhXekpRUTJSRHpUTTJ0WGd0WmhwZkhRZUpjWkpNQjZmWFhKV2h4RTdadE9va1RreUZEUTVTTkJiS2dBbWloN0NXRFBocTZNdGhSeEhwQ3F0dkxRaUJaamVBZ2gzcEFySFRfMElJM1JZRms?oc=5",
+        "source": "The Malaysian Reserve",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGlFS1QxLWVqbUs5dlVJTUZYNHp1akhERlN1ZHRCSXpZUFU3T3hIdGZfMjlISFpXR3lmRWFoalpkZTQ3WWZUdF9VVVhXekpRUTJSRHpUTTJ0WGd0WmhwZkhRZUpjWkpNQjZmWFhKV2h4RTdadE9va1RreUZEUTVTTkJiS2dBbWloN0NXRFBocTZNdGhSeEhwQ3F0dkxRaUJaamVBZ2gzcEFySFRfMElJM1JZRms?oc=5\" ",
+        "ts": 1797998875.0,
+        "published_sgt": "2026-12-23 12:07 SGT",
+        "score": 11.5,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnByRFBwSWZqZDgwdWtrOG9VeE1wU0s4M1ZETGR3dGo4ZGZyV2NoSTB3cUEzWUp1YkNiQXpVWmM5ckdsdlNRZWZOTkE5SExLUy13My1VdDRFcnBwdGtPb1Y0ZzkwZTk0aUhwNXRPeXY3LUpJeVFmTlR5bUh1aWtiWmpvQWRKc1lBaWpab0JoNnNVYXd5eEpydEpQMUtKeU5rMTY1ZWFjSE1UTlVsOUVpcEI3Z041WkgzSUphY2phU1ZWVmpTN1VOS041aHRXQlhFLWc?oc=5",
+        "source": "Free Malaysia Today",
+        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSnByRFBwSWZqZDgwdWtrOG9VeE1wU0s4M1ZETGR3dGo4ZGZyV2NoSTB3cUEzWUp1YkNiQXpVWmM5ckdsdlNRZWZOTkE5SExLUy13My1VdDRFcnBwdGtPb1Y0ZzkwZTk0aUhwNXRPeXY3LUpJeVFmTlR5bUh1aWtiWmpvQWRKc1lBaWpab0JoNnNVYXd5eEpydEpQMUtKeU5rMTY1ZWFjSE1UTlVsOUVpcEI3Z0",
+        "ts": 1798122660.0,
+        "published_sgt": "2026-12-24 22:31 SGT",
+        "score": 10.0,
+        "impact": "HIGH IMPACT"
+      },
+      {
+        "title": "Bursa Malaysia up at midday on continued buying in financial heavyweights",
+        "url": "https://www.malaymail.com/news/money/2026/12/24/bursa-malaysia-up-at-midday-on-continued-buying-in-financial-heavyweights/248331",
         "source": "Malay Mail Money",
-        "summary": "KUALA LUMPUR, Dec 23 — The ringgit gained against the US dollar and most major currencies on Wednesday, amid continued b...",
-        "ts": 1798024020.0,
-        "published_sgt": "2026-12-23 19:07 SGT",
+        "summary": "KUALA LUMPUR, Dec 24 — Bursa Malaysia ended the morning session higher today, tracking gains across regional markets, as...",
+        "ts": 1798093800.0,
+        "published_sgt": "2026-12-24 14:30 SGT",
         "score": 10.0,
         "impact": "HIGH IMPACT"
       },
       {
-        "title": "Public Bank Restricts Overseas Access To Online And Mobile Banking",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVduU2F6ak96bjVuOW5IamdhUWNqQVBSMnpTYVY4Wk9EMGZYWUFyX2ZWVFdIZmxpT2RZTnJKRFpaSlRrdVh2aGdDdy04WEt2X1JtX1VCV3I4bGVNRXVMOUdna0ZvV3RUTUNuNkZROGtWcm5Zc0xiTTRSYUdxc2V1TG10a1lrcTZJdlVULXZINmJ6em42WGg5elNNMTlUWjJheXFyRTBDejJmODA1RkZTMA?oc=5",
-        "source": "BusinessToday Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVduU2F6ak96bjVuOW5IamdhUWNqQVBSMnpTYVY4Wk9EMGZYWUFyX2ZWVFdIZmxpT2RZTnJKRFpaSlRrdVh2aGdDdy04WEt2X1JtX1VCV3I4bGVNRXVMOUdna0ZvV3RUTUNuNkZROGtWcm5Zc0xiTTRSYUdxc2V1TG10a1lrcTZJdlVULXZINmJ6em42WGg5elNNMTlUWjJheXFyRTBDejJmODA1RkZTMA?oc=5\" targe",
-        "ts": 1798020881.0,
-        "published_sgt": "2026-12-23 18:14 SGT",
-        "score": 10.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Bursa Malaysia climbs 0.69pc as year-end window dressing lifts key index",
-        "url": "https://www.malaymail.com/news/money/2026/12/23/bursa-malaysia-climbs-069pc-as-year-end-window-dressing-lifts-key-index/248246",
-        "source": "Malay Mail Money",
-        "summary": "KUALA LUMPUR, Dec 23 — Bursa Malaysia’s key index closed higher on Wednesday, extending the previous session’s gains, bu...",
-        "ts": 1798020840.0,
-        "published_sgt": "2026-12-23 18:14 SGT",
-        "score": 10.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Record palm oil stocks force Malaysian processors to cut raw material purchases",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDRaRnRoUHVLbGhlOTBMQ09KYTIyT3J6SzlOdDdiSDR1Mm5ZSWZ4MFI0dnBYY050VWRqLUxvYWZWblI3M3Rsc3ZwakczNDhPQ3pVRmRZV1p1SlJkVWU4emxIeXB1QUNubGJkSFNiYnRiZk1WSGdNNHFZNjdHUHU3SEhuSnRGLWNyVDZETDNEc0JzeDFZZUtDTUs5YXljaDN3SGZaRFl1YXVwYmJ3d0RJMXJvdlM1Zw?oc=5",
-        "source": "УкрАгроКонсалт",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDRaRnRoUHVLbGhlOTBMQ09KYTIyT3J6SzlOdDdiSDR1Mm5ZSWZ4MFI0dnBYY050VWRqLUxvYWZWblI3M3Rsc3ZwakczNDhPQ3pVRmRZV1p1SlJkVWU4emxIeXB1QUNubGJkSFNiYnRiZk1WSGdNNHFZNjdHUHU3SEhuSnRGLWNyVDZETDNEc0JzeDFZZUtDTUs5YXljaDN3SGZaRFl1YXVwYmJ3d0RJMXJvdlM1Zw?oc=",
-        "ts": 1798002549.0,
-        "published_sgt": "2026-12-23 13:09 SGT",
-        "score": 10.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Consumer And Banking Stocks To Lead KLCI Recovery In 2027, Kenanga Targets 1,760 Points",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNncwdjV4YkY3ZTk3c0RWVmV5RUtDbGp6eVN6SzJfT1lLNkV3clBPd2NrY0d4bDMxQUlyd3RGZThBRGJKYU5Lb3pwVDhMd3h3Rk15b3JUWmFfVHZNNko2czViUC1iemllUWpLdGQyLWp2VkJ4RHRjZ0lUZzNwWGxhMEVQc0pxZ2xNRVFjdUZOSEU4MEZ0U2VCMENyWTlUY25kM2dBT2tTeUprRTNCVGwzMElwZDI5YXpQV001MkZCc25sTVJmYjExM3dB?oc=5",
-        "source": "BusinessToday Malaysia",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPNncwdjV4YkY3ZTk3c0RWVmV5RUtDbGp6eVN6SzJfT1lLNkV3clBPd2NrY0d4bDMxQUlyd3RGZThBRGJKYU5Lb3pwVDhMd3h3Rk15b3JUWmFfVHZNNko2czViUC1iemllUWpLdGQyLWp2VkJ4RHRjZ0lUZzNwWGxhMEVQc0pxZ2xNRVFjdUZOSEU4MEZ0U2VCMENyWTlUY25kM2dBT2tTeUprRTNCVGwzMElwZDI5YXpQV0",
-        "ts": 1797992645.0,
-        "published_sgt": "2026-12-23 10:24 SGT",
-        "score": 10.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "FBM KLCI Stays In The Green, Investors Pick Up Blue Chips",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2FrS3BVbGhHRGZLYW1sVUZ1SGdYaWJSTDhBOGtBOUdQMWtYaU5qMzVOMjFMRE03TnRFQjQ4QThhclBGQlZxbE9DQlAwVG1XenZRRTNGYWxSTVFsLW9xclg0MDZ4c0hjN1hzS3hiVmx2MVcxclE2c1BmeHVLdDJXd2pIMVZyd0haODF2Vi1MZm1nMW9GWEFFV2d4OXNudjJIQ0pR?oc=5",
-        "source": "BusinessToday Malaysia",
-        "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2FrS3BVbGhHRGZLYW1sVUZ1SGdYaWJSTDhBOGtBOUdQMWtYaU5qMzVOMjFMRE03TnRFQjQ4QThhclBGQlZxbE9DQlAwVG1XenZRRTNGYWxSTVFsLW9xclg0MDZ4c0hjN1hzS3hiVmx2MVcxclE2c1BmeHVLdDJXd2pIMVZyd0haODF2Vi1MZm1nMW9GWEFFV2d4OXNudjJIQ0pR?oc=5\" target=\"_blank\"",
-        "ts": 1797989371.0,
-        "published_sgt": "2026-12-23 09:29 SGT",
-        "score": 10.0,
-        "impact": "HIGH IMPACT"
-      },
-      {
-        "title": "Ringgit forecast next week: Why Malaysia’s strong economy could fuel an OPR hike",
-        "url": "https://www.malaymail.com/news/money/2026/12/19/ringgit-forecast-next-week-why-malaysias-strong-economy-could-fuel-an-opr-hike/247768",
-        "source": "Malay Mail Money",
-        "summary": "KUALA LUMPUR, Dec 19 — The ringgit is expected to trade in positive territory against the US dollar next week, supported...",
-        "ts": 1797648660.0,
-        "published_sgt": "2026-12-19 10:51 SGT",
+        "title": "FBM KLCI rally masks brutal sell-off in most active stocks [WATCH]",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDRLZkxqOWVEaV9PRjZadG94bUVxZmY5WDJDNDg3Xzh1UlE2VHY2NGtoSEdLSjJhQ1QxbV95d1pzaHFPeEJvS2F0ek90VWlLV3J0UDQ3N2J0UFc5T2xKQW1DM1BpNW8waVhrRUJsT0ZoN2tPQWJqWjM2LWF5RHJfTkluaTlCR1R5OG9nUUdnaWxTUlJrdy1ZYlJ5MXd6MGRPcWR2QWVkbFR5VXdFeEg1ZW5fTEhFd9IBuwFBVV95cUxQUUlNdWN1OS1jZW1DdXBTOG5LUWRMLUxWYm1sYWdsZ2dSNU5tWnVMdjhiRUhQSTZrM1ZXSXNpSndVT0FWNkNUZjBBRUc2R2dmcGlTZXUxUjNodWJHUEpqVi1rYXhDOXZYbC1PR2tWcXJDazNFaHVIWW9tMUowUklMOFhwUGlCc3lfRlNvV0MzbGZKaWNrSmZfYTJfRzFVbEtwNk85Vm1SUjFWLTNfYzJ1ZG1iVWdpTzJBaFhN?oc=5",
+        "source": "NST Online",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQSDRLZkxqOWVEaV9PRjZadG94bUVxZmY5WDJDNDg3Xzh1UlE2VHY2NGtoSEdLSjJhQ1QxbV95d1pzaHFPeEJvS2F0ek90VWlLV3J0UDQ3N2J0UFc5T2xKQW1DM1BpNW8waVhrRUJsT0ZoN2tPQWJqWjM2LWF5RHJfTkluaTlCR1R5OG9nUUdnaWxTUlJrdy1ZYlJ5MXd6MGRPcWR2QWVkbFR5VXdFeEg1ZW5fTEhFd9IBuw",
+        "ts": 1798091354.0,
+        "published_sgt": "2026-12-24 13:49 SGT",
         "score": 10.0,
         "impact": "HIGH IMPACT"
       }
@@ -534,6 +536,6 @@
     "status": "ok",
     "stale": false,
     "error": null,
-    "fetched_at": "2026-12-24 07:03 SGT"
+    "fetched_at": "2026-12-25 07:06 SGT"
   }
 }
